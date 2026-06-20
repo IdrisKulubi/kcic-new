@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-06-20T17:13:00.000Z",
+  "title": "Design System: KCIC Public Website",
+  "extensions": {
+    "colorMeta": {
+      "brand-green": {
+        "role": "primary",
+        "displayName": "Growth Green",
+        "canonical": "oklch(74% 0.18 130)",
+        "tonalRamp": ["#1a280b", "#335016", "#4d7822", "#66a02d", "#80c738", "#9ddf4b", "#b5e778", "#f3fbe9"]
+      },
+      "brand-blue": {
+        "role": "secondary",
+        "displayName": "Innovation Cyan",
+        "canonical": "oklch(68% 0.14 220)",
+        "tonalRamp": ["#00232c", "#004558", "#006885", "#008ab1", "#00addd", "#33c7ef", "#66d5f3", "#e6f8fd"]
+      },
+      "brand-orange": {
+        "role": "tertiary",
+        "displayName": "Community Orange",
+        "canonical": "oklch(68% 0.16 35)",
+        "tonalRamp": ["#5a2818", "#8a3d24", "#d05a35", "#e97451", "#f0906f", "#f5a88a", "#f8c0a8", "#fdf0eb"]
+      },
+      "section-dark": {
+        "role": "neutral",
+        "displayName": "Charcoal Depth",
+        "canonical": "oklch(22% 0.02 260)",
+        "tonalRamp": ["#0a0c12", "#111827", "#1a1f2e", "#252b3d", "#303748", "#4a5168", "#6b7280", "#9ca3af"]
+      },
+      "page-warm": {
+        "role": "neutral",
+        "displayName": "Warm Page",
+        "canonical": "oklch(98% 0.008 85)",
+        "tonalRamp": ["#8a8478", "#a39d92", "#bdb7ad", "#d6d1c8", "#e8e4dc", "#f0ece4", "#f5f2ec", "#faf8f5"]
+      },
+      "text-body": {
+        "role": "neutral",
+        "displayName": "Body Gray",
+        "canonical": "oklch(42% 0.005 260)",
+        "tonalRamp": ["#1c1c1d", "#383839", "#535556", "#6f7173", "#8b8d90", "#bfc1c3", "#dfe0e1", "#f7f7f8"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Hero headlines on dark photographic bands only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles across beliefs, impact, newsroom." },
+      "body": { "displayName": "Body", "purpose": "Paragraphs at 1.125rem; max 65–75ch; always accessible gray on light." },
+      "label": { "displayName": "Label", "purpose": "Uppercase section eyebrows with wide letter-spacing." }
+    },
+    "shadows": [
+      { "name": "ambient-card", "value": "0 18px 55px rgba(26,31,46,0.08)", "purpose": "Light-section content cards at rest." },
+      { "name": "elevated-hover", "value": "0 26px 90px rgba(128,199,56,0.16)", "purpose": "Dark-section cards on hover with slight lift." },
+      { "name": "cta-glow", "value": "0 14px 35px rgba(128,199,56,0.28)", "purpose": "Primary green CTA buttons." },
+      { "name": "nav-depth", "value": "0 25px 50px rgba(0,0,0,0.15)", "purpose": "Scrolled sticky navbar." }
+    ],
+    "motion": [
+      { "name": "ease-out-quart", "value": "cubic-bezier(0.25, 1, 0.5, 1)", "purpose": "Default UI transitions and GSAP ease-out substitute." },
+      { "name": "gsap-power3-out", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "MagneticButton cursor follow and nav tweens." },
+      { "name": "hero-crossfade", "value": "1800ms ease-out", "purpose": "Hero image carousel opacity and scale transitions." },
+      { "name": "nav-scroll", "value": "500ms ease", "purpose": "Navbar background contrast shift on scroll." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" },
+      { "name": "xl", "value": "1280px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main CTA on hero, navbar, and forms.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Explore our impact<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 10px; background: var(--brand-green, #80c738); color: #10220a; font-family: Geist, system-ui, sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 14px 35px rgba(128,199,56,0.28); transition: box-shadow 0.3s cubic-bezier(0.25, 1, 0.5, 1); } .ds-btn-primary:hover { box-shadow: 0 18px 45px rgba(128,199,56,0.38); } .ds-btn-primary:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(128,199,56,0.2); }"
+    },
+    {
+      "name": "Ghost Light Button",
+      "kind": "button",
+      "refersTo": "button-ghost-light",
+      "description": "Secondary CTA on dark hero sections.",
+      "html": "<a class=\"ds-btn-ghost-light\" href=\"#\">See the challenge</a>",
+      "css": ".ds-btn-ghost-light { display: inline-flex; align-items: center; justify-content: center; gap: 8px; height: 48px; padding: 0 20px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.25); background: rgba(255,255,255,0.1); color: #ffffff; font-family: Geist, system-ui, sans-serif; font-size: 14px; font-weight: 600; text-decoration: none; backdrop-filter: blur(12px); transition: background 0.3s ease; } .ds-btn-ghost-light:hover { background: rgba(255,255,255,0.15); } .ds-btn-ghost-light:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(255,255,255,0.2); }"
+    },
+    {
+      "name": "Newsletter Input",
+      "kind": "input",
+      "refersTo": "card-dark-glass",
+      "description": "Email field in dark footer newsletter card.",
+      "html": "<input class=\"ds-input-newsletter\" type=\"email\" placeholder=\"Your email address\" />",
+      "css": ".ds-input-newsletter { height: 48px; width: 100%; padding: 0 16px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); background: #ffffff; color: #1c1c1d; font-family: Geist, system-ui, sans-serif; font-size: 14px; outline: none; transition: border-color 0.2s ease, box-shadow 0.2s ease; } .ds-input-newsletter:focus { border-color: #80c738; box-shadow: 0 0 0 4px rgba(128,199,56,0.2); }"
+    },
+    {
+      "name": "Sticky Navbar",
+      "kind": "nav",
+      "refersTo": "nav-scrolled",
+      "description": "Fixed top navigation with scrolled dark state.",
+      "html": "<header class=\"ds-nav\"><nav class=\"ds-nav-inner\"><a class=\"ds-nav-logo\" href=\"#\">KCIC</a><div class=\"ds-nav-links\"><a href=\"#\" class=\"ds-nav-link\">About Us</a><a href=\"#\" class=\"ds-nav-link\">Our Work</a></div><a class=\"ds-nav-cta\" href=\"#\">Partner with us</a></nav></header>",
+      "css": ".ds-nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; background: rgba(26,31,46,0.95); border-bottom: 1px solid rgba(255,255,255,0.1); padding: 12px 0; color: #ffffff; box-shadow: 0 25px 50px rgba(0,0,0,0.15); backdrop-filter: blur(20px); } .ds-nav-inner { display: flex; align-items: center; justify-content: space-between; max-width: 80rem; margin: 0 auto; padding: 0 24px; gap: 24px; } .ds-nav-logo { font-weight: 600; color: #ffffff; text-decoration: none; } .ds-nav-links { display: flex; gap: 4px; padding: 4px; border-radius: 9999px; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.08); } .ds-nav-link { padding: 8px 16px; border-radius: 9999px; font-size: 14px; font-weight: 500; color: rgba(255,255,255,0.82); text-decoration: none; transition: background 0.2s ease; } .ds-nav-link:hover { background: rgba(255,255,255,0.12); color: #ffffff; } .ds-nav-cta { display: inline-flex; align-items: center; height: 40px; padding: 0 16px; border-radius: 10px; background: #80c738; color: #10220a; font-size: 14px; font-weight: 600; text-decoration: none; box-shadow: 0 14px 35px rgba(128,199,56,0.25); }"
+    },
+    {
+      "name": "Category Chip",
+      "kind": "chip",
+      "refersTo": "button-primary",
+      "description": "News card category pill with solid brand colour.",
+      "html": "<span class=\"ds-chip ds-chip-green\">Insight</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border-radius: 9999px; font-family: Geist, system-ui, sans-serif; font-size: 12px; font-weight: 600; } .ds-chip-green { background: #80c738; color: #10220a; }"
+    },
+    {
+      "name": "Light Content Card",
+      "kind": "card",
+      "refersTo": "card-light",
+      "description": "Beliefs and news cards on warm cream sections.",
+      "html": "<article class=\"ds-card-light\"><h3 class=\"ds-card-title\">People-centric innovation</h3><p class=\"ds-card-body\">We prioritise the wellbeing of employees, entrepreneurs, and communities.</p></article>",
+      "css": ".ds-card-light { padding: 24px; border-radius: 10px; border: 1px solid #dfe0e1; background: #ffffff; box-shadow: 0 18px 55px rgba(26,31,46,0.08); } .ds-card-title { margin: 0 0 12px; font-family: Geist, system-ui, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.35; color: #1c1c1d; } .ds-card-body { margin: 0; font-family: Geist, system-ui, sans-serif; font-size: 14px; line-height: 1.75; color: #535556; }"
+    },
+    {
+      "name": "Dark Glass Stat Card",
+      "kind": "card",
+      "refersTo": "card-dark-glass",
+      "description": "Impact statistics on charcoal sections.",
+      "html": "<article class=\"ds-card-dark\"><div class=\"ds-stat-value\">57,517</div><div class=\"ds-stat-label\">Jobs created</div></article>",
+      "css": ".ds-card-dark { padding: 24px; border-radius: 10px; border: 1px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.09); backdrop-filter: blur(20px); color: #ffffff; } .ds-stat-value { font-family: Geist, system-ui, sans-serif; font-size: 48px; font-weight: 600; color: #80c738; line-height: 1; } .ds-stat-label { margin-top: 8px; font-family: Geist, system-ui, sans-serif; font-size: 14px; color: rgba(255,255,255,0.7); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Warm Proof",
+    "overview": "KCIC's visual system proves climate entrepreneurship through people, enterprises, and evidence, not decorative climate metaphors. Warm cream and tinted section bands carry human photography and stories; committed green, cyan, and orange surfaces mark action and impact; dark charcoal bands anchor hero, impact, and footer moments.",
+    "keyCharacteristics": [
+      "Alternating warm cream, tinted greens/cyans, and charcoal section bands",
+      "Geist Sans throughout; hierarchy via scale and weight",
+      "GSAP scroll-linked nav and staggered entrances with reduced-motion respect",
+      "Body copy on accessible neutrals; brand green/cyan for accents and buttons only",
+      "Solid brand green CTAs; no gradient text"
+    ],
+    "rules": [
+      { "name": "The Contrast Rule", "body": "Brand green and cyan fail WCAG AA for normal-sized text on white. Use #535556 or #1c1c1d for body copy.", "section": "colors" },
+      { "name": "The Section Rhythm Rule", "body": "No more than two consecutive sections may share the same background family.", "section": "colors" },
+      { "name": "The No Faint Tint Rule", "body": "Brand colours on light sections must be visible. Faint 5–15% opacity washes alone are prohibited.", "section": "colors" },
+      { "name": "The Scale Rule", "body": "Maintain at least 1.25 ratio between hierarchy steps.", "section": "typography" },
+      { "name": "The Visible Glass Rule", "body": "Glass treatments are permitted only on dark or photographic backgrounds where contrast is guaranteed.", "section": "elevation" },
+      { "name": "The Flat Band Rule", "body": "Section backgrounds do the heavy lifting. Do not add card wrappers when a full-width band suffices.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do alternate section backgrounds using warm cream, tinted greens/cyans, and charcoal bands.",
+      "Do use #535556 or #1c1c1d for all body text on light backgrounds.",
+      "Do pair every impact statistic with reporting period and source context.",
+      "Do reference CSS custom properties in new code.",
+      "Do respect prefers-reduced-motion for GSAP animations."
+    ],
+    "donts": [
+      "Don't use generic NGO aesthetic: stock leaf-and-globe imagery, vague mission copy.",
+      "Don't use SaaS startup clichés: hero-metric blocks, gradient text, identical icon-plus-heading card grids.",
+      "Don't build dense government portal IA: link walls with no visual rhythm.",
+      "Don't ship all-white sections where brand colours appear only as faint 5–15% opacity tints.",
+      "Don't use border-left greater than 1px as a coloured accent stripe on cards.",
+      "Don't use brand green or cyan for normal-sized body text on white.",
+      "Don't show Apply CTAs when programme applications are closed."
+    ]
+  }
+}

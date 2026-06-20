@@ -48,7 +48,21 @@
 }
 
 :root {
-    --background: oklch(1 0 0);
+    --brand-green: #80c738;
+    --brand-green-dark: #4d7822;
+    --brand-blue: #00addd;
+    --brand-blue-dark: #006885;
+    --brand-gray: #8b8d90;
+    --brand-orange: #e97451;
+    --brand-orange-light: #f0906f;
+    --brand-orange-dark: #d05a35;
+    --section-bg-dark: #1a1f2e;
+    --section-bg-green: #1b3a1a;
+    --section-bg-teal: #0a2a33;
+    --section-bg-warm: #faf6f0;
+    --section-bg-green-tint: #f0f9e8;
+    --section-bg-cyan-tint: #e8f8fd;
+    --background: #faf8f5;
     --foreground: oklch(0.145 0 0);
     --card: oklch(1 0 0);
     --card-foreground: oklch(0.145 0 0);
@@ -122,8 +136,35 @@
     }
   body {
     @apply bg-background text-foreground;
+    background:
+      radial-gradient(circle at top left, rgba(128, 199, 56, 0.18), transparent 30rem),
+      radial-gradient(circle at 80% 10%, rgba(0, 173, 221, 0.16), transparent 28rem),
+      #faf8f5;
     }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
     }
+}
+
+@layer utilities {
+  .brand-container {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .texture-dots {
+    background-image: radial-gradient(rgba(255, 255, 255, 0.12) 1px, transparent 1px);
+    background-size: 22px 22px;
+  }
+
+  .warm-texture {
+    background-image:
+      linear-gradient(120deg, rgba(128, 199, 56, 0.07), transparent 34%),
+      radial-gradient(rgba(0, 173, 221, 0.08) 1px, transparent 1px);
+    background-size: auto, 24px 24px;
+  }
+
+  .will-animate {
+    will-change: transform, opacity, clip-path;
+  }
 }
